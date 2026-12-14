@@ -1,39 +1,17 @@
-# Goluskin's (2016) Bottom Heat-Loss Conjecture Is True: Algebraic Bounds in Internally Heated Convection at All Prandtl Numbers
+# Algebraic bounds for Goluskin's (2016) bottom heat-loss conjecture, stress-free and clamped trace inequalities, rotating `Pr = ∞` bounds, and certified Chebyshev bulk-temperature bounds
 
-**Author:** Dave Goel  
-**Version:** v1.05 (December 12, 2026)
+The compared statement uses only Mathlib definitions, zero custom definitions, zero custom interface structures, and zero custom axioms, and its proof uses zero custom axioms and imports only Mathlib together with the unconditional `GoluskinBottomHeatLoss` proof modules. Lean proves five unconditional pure-Mathlib mathematical pillars of [*Goluskin's (2016) Bottom Heat-Loss Conjecture Is True: Algebraic Bounds in Internally Heated Convection at All Prandtl Numbers*](https://doi.org/10.5281/zenodo.25144900): exponential and clipped-quadratic concave test-function coercivity, nonnegative IH1/IH3 Green-kernel Cauchy–Schwarz sublayer pairing, master thin-layer optimization, and in-kernel certification of all 8 algebraic lower bounds for `R ≥ 10⁵` across all four regimes (Theorem 1, Table 3); the quantitative stress-free trace inequality with sharp peak `1/(6√3 λ)` together with the sharp clamped Poincaré bound `1/420`, `L^∞` interpolation, and wavenumber-`k`-cancelling fourth-order clamped Stokes mode bound (Lemma 3.1, Section 3.4); exact rotating Stokes mode elimination, sharp `2^{2/3}/3` Stokes and NH-QG multiplier bounds, the `36/(5π) r^{5/3}` series bound, optimized rotating bottom bounds (`5/22`, `11.6978`, `5/34`, `25.9655`), the common rotating mean-temperature bound `0.83697 ρ^{-3/4} - 2.73646 ρ^{-3/2}` for `ρ ≥ 9.081`, and strict improvement over both Zhang et al. (2026) branches (Theorem 2); weighted wall-measurement Fubini–Cauchy–Schwarz reduction and in-kernel certification of all 10 degree-7 Chebyshev wall-weight prefactors for stress-free bulk mean temperature `Θ_* ≥ c R^{-5/17}` (Theorem 3, Table 4); and exact monotonicity and monotone-partition Riemann upper enclosure of the prior fixed-period functional `𝓑[μ₀]` (Section 7).
 
-## Overview
+| Pillar | Verified result |
+|---|---|
+| Concave coercivity, Green pairing & all 8 certified bounds (Thm 1, Table 3) | Proves exponential and clipped-quadratic concave test-function coercivity, IH1 and IH3 Green-kernel Cauchy–Schwarz sublayer pairing with exact `z^β y^β` double integrals, unique global optimization of the master layer bound, and all 8 certified algebraic lower bounds (`1.7306 R^{-1/3}` through `2.1630 R^{-7/12}`) for `R ≥ 10⁵`. |
+| Stress-free trace & clamped biharmonic Stokes interpolation (Lem 3.1, §3.4) | Proves the half-line stress-free Green function ODE and integral, sharp peak `1/(6√3 λ)` and spectral sine-series trace inequality, sharp clamped Poincaré constant `1/420`, `L^∞` interpolation `√2 (1 + 2/√105) A^{3/4} F^{1/4}`, and exact `k`-cancelling fourth-order clamped Stokes mode bounds. |
+| Rotating `Pr = ∞` bottom & mean-temperature bounds (Thm 2) | Proves exact rotating Stokes mode elimination, sharp `2^{2/3}/3` rotating Stokes and NH-QG multiplier bounds, the `36/(5π) r^{5/3}` decreasing-series integral bound, optimized rotating IH1/IH3 bottom bounds (`5/22`, `11.6978`, `5/34`, `25.9655`), common mean-temperature lower bound for `ρ ≥ 9.081`, and strict superiority over both Zhang et al. (2026) branches (`ρ ≥ 14.33` and `ρ ≥ 19.18`). |
+| Stress-free bulk mean temperature & all 10 Chebyshev prefactors (Thm 3, Table 4) | Proves the weighted wall Fubini–Cauchy–Schwarz inequality, uniform scalar residual reduction `0 < sfMeanResidual → c R^{-5/17} ≤ Θ` for IH1 and IH3, and existence of nonnegative normalized continuous wall weights certifying all 10 finite-`R` and asymptotic Table 4 prefactors (`1.01508524 .. 1.18556942` for IH1; `1.59085172 .. 1.69755807` for IH3). |
+| Prior fixed-period functional `𝓑[μ₀]` (§7) | Proves exact pointwise monotonicity (`μ₁ ≤ μ₂ → 𝓑[μ₂] ≤ 𝓑[μ₁]`) and a rigorous monotone-partition Riemann upper enclosure for `𝓑[μ₀]`. |
 
-This repository accompanies the preprint:
+[Statement](lean/RegistryChallenge.lean) · [Proof](lean/RegistrySolution.lean) · [Guide](lean/WHAT_TO_READ.md) · [How to verify](lean/README.md)
 
-> **Goluskin's (2016) Bottom Heat-Loss Conjecture Is True: Algebraic Bounds in Internally Heated Convection at All Prandtl Numbers**  
-> Dave Goel
+The sole comparison covers `GoluskinBottomHeatLossTarget.goluskin_bottom_heat_loss_core_theorems` (Theorems 1–3, Lemma 3.1, Sections 3.4 and 7, and Tables 3–4 of the [public `v1.05` preprint commit `d8a81975`](https://github.com/david44hello/paper_goluskin-bottom-heat-loss-conjecture/tree/d8a819755f475a47945fae46a103a08a38c5e2ce); sole parent `main` `d8a819755f475a47945fae46a103a08a38c5e2ce`). Existence and regularity of 3D Boussinesq PDE solutions (assumed via standard global a priori balances) and companion offline numerical verification scripts remain outside it. The [claim map](lean/CLAIM_MAP.tsv) indexes the compared theorem together with its 9 unconditional component declarations in `GoluskinBottomHeatLoss`.
 
-We prove Goluskin's (2016) Conjecture 2 in full. Between equally cold plates heated uniformly throughout the fluid volume, the bottom heat-loss fraction is at least $1.7306\,R^{-1/3}$ for heat Rayleigh number $R \ge 10^5$, in two and three dimensions, for all positive or infinite Prandtl numbers, with no-slip or stress-free boundaries, uniformly in horizontal periods and rotation, replacing an exponentially small guarantee with a power law free of profile assumptions. For an insulated floor (IH3), its mean temperature is at least $2.3044\,R^{-2/3}$, the first arbitrary-Prandtl algebraic bound toward Goluskin's Conjecture 1 ($R^{-1/3}$). Sharper exponents hold for stress-free plates in 2D or at infinite Prandtl number ($-5/16$, $-5/8$) and at infinite Prandtl number for no-slip floors ($-3/10$, $-3/5$ with arbitrary rotation; $-7/24$, $-7/12$ without rotation on two no-slip plates). We also sharpen rotating and stress-free bulk mean-temperature bounds and extend all full-system estimates to energy solutions; rational and interval arithmetic certify the main prefactors.
-
-## Contents
-
-- `paper/goluskin_bottom_heat_loss_conjecture_v1.05.pdf` — the preprint (19 pages).
-- `paper/goluskin_bottom_heat_loss_conjecture_v1.05.tex` — self-contained single-file LaTeX source of the PDF above.
-- `replay/heat-bounds-replay-v1.tar.gz` — byte-identical frozen verification archive (`SHA-256: fa1ee167114b57ca51f1def414f4e8fb2e0bfd402e8c697c6fc85d8f9b945e29`).
-- `heat-bounds/` — unpacked verification suite (`replay.py`, `check.py`, `audit.py`, `weights.json`, `SHA256SUMS`, `requirements.txt`, `search.py`, `README.md`).
-
-## Computational Verification
-
-To verify the file manifest using only the Python standard library:
-
-```bash
-python3 heat-bounds/replay.py --integrity-only
-```
-
-To execute the full rational polynomial and 192-bit Arb interval-arithmetic verification (`python-flint==0.9.0`, ~5 seconds on a single CPU core):
-
-```bash
-pip install -r heat-bounds/requirements.txt
-python3 heat-bounds/replay.py
-```
-
-## License
-
-All rights reserved.
+Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.

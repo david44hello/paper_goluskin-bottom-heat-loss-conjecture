@@ -1,0 +1,16 @@
+-- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
+module
+
+import GoluskinBottomHeatLoss
+import RegistrySolution
+
+#print axioms GoluskinBottomHeatLossTarget.goluskin_bottom_heat_loss_core_theorems
+#print axioms GoluskinBottomHeatLoss.sec2_conductive_and_global_balances
+#print axioms GoluskinBottomHeatLoss.thm1_concave_and_thin_layer_master
+#print axioms GoluskinBottomHeatLoss.sec3_wall_velocity_bounds_and_sf_trace
+#print axioms GoluskinBottomHeatLoss.sec3_4_clamped_biharmonic_interpolation
+#print axioms GoluskinBottomHeatLoss.thm1_certified_bottom_bounds
+#print axioms GoluskinBottomHeatLoss.thm2_rotating_bounds_and_nhqg_upgrade
+#print axioms GoluskinBottomHeatLoss.thm3_weighted_wall_and_scalar_reduction
+#print axioms GoluskinBottomHeatLoss.thm3_certified_chebyshev_prefactors
+#print axioms GoluskinBottomHeatLoss.sec4_and_sec7_weak_transfer_and_comparison

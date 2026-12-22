@@ -1,0 +1,2 @@
+3a0c108289900bace6134876effad0fa1c3b5268aee806b9cb028dbf7fd629bd  goluskin_bottom_heat_loss_conjecture_v3.pdf
+6f5262d819b9f33fccae7d28828d79f2a5d82631071c28804593fd69295a4072  source.zip

@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-22 22:34:06 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 192efb3de36713df07c58153c9004a4ed49c16df1d0833ae8db96fbb1bdd4e37
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-22 22:34:00 UTC (signed by DigiCert, serial 0x20CC851A4A368EEE8FD6BCA9BFC4AFE5; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-22 22:34 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981239 at 2026-12-22 22:53:33 UTC (block hash 000000000000000000008c22a3b9b7b70b8a6d42b5d6cedabe2d278c3571c8ff; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -23,8 +23,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 192efb3de36713df07c58153c9004a4ed49c16df1d0833ae8db96fbb1bdd4e37) at 2026-12-22 22:34:00 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): goluskin_bottom_heat_loss_conjecture_v3.pdf.tsr certifies goluskin_bottom_heat_loss_conjecture_v3.pdf (SHA-256 3a0c108289900bace6134876effad0fa1c3b5268aee806b9cb028dbf7fd629bd) at 2026-12-22 22:34:00 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 192efb3de36713df07c58153c9004a4ed49c16df1d0833ae8db96fbb1bdd4e37) — Pending Bitcoin confirmation — submitted 2026-12-22 22:34 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): goluskin_bottom_heat_loss_conjecture_v3.pdf.ots certifies goluskin_bottom_heat_loss_conjecture_v3.pdf (SHA-256 3a0c108289900bace6134876effad0fa1c3b5268aee806b9cb028dbf7fd629bd) — Pending Bitcoin confirmation — submitted 2026-12-22 22:34 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 192efb3de36713df07c58153c9004a4ed49c16df1d0833ae8db96fbb1bdd4e37) — Confirmed in Bitcoin block #981239 at 2026-12-22 22:53:33 UTC (block 000000000000000000008c22a3b9b7b70b8a6d42b5d6cedabe2d278c3571c8ff).
+- OpenTimestamps (.ots): goluskin_bottom_heat_loss_conjecture_v3.pdf.ots certifies goluskin_bottom_heat_loss_conjecture_v3.pdf (SHA-256 3a0c108289900bace6134876effad0fa1c3b5268aee806b9cb028dbf7fd629bd) — Confirmed in Bitcoin block #981239 at 2026-12-22 22:53:33 UTC (block 000000000000000000008c22a3b9b7b70b8a6d42b5d6cedabe2d278c3571c8ff).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

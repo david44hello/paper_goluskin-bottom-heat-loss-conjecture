@@ -3,13 +3,13 @@
 **Author:** Dave Goel ([ORCID: 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))
 
 - **Master record & proofs (MathPreprints):** https://mathpreprints.org/DYHBM.KZJTJ
-- **Current public version:** v3 (December 22, 2026; original v1: December 13, 2026)
+- **Current public version:** v4 (December 23, 2026; first public version: December 13, 2026, 06:19 UTC)
 - **Zenodo Concept DOI (all versions):** https://doi.org/10.5281/zenodo.25144899
-- **Zenodo v3 DOI:** https://doi.org/10.5281/zenodo.25545665
+- **Zenodo v4 DOI:** https://doi.org/10.5281/zenodo.25548848
 - **Hexagon:** https://hexagonmath.org/2612.01598
 - **Cryptographic timestamp proofs:** https://github.com/david44hello/paper_goluskin-bottom-heat-loss-conjecture/tree/main/timestamps
 
-[Read the `v3` paper](paper/goluskin_bottom_heat_loss_conjecture_v3.pdf) · [`v3` LaTeX source](paper/goluskin_bottom_heat_loss_conjecture_v3.tex)
+[Read the `v4` paper](paper/goluskin_bottom_heat_loss_conjecture_v4.pdf) · [`v4` LaTeX source](paper/goluskin_bottom_heat_loss_conjecture_v4.tex)
 
 ## Abstract
 
@@ -21,9 +21,9 @@ Lean 4 source: https://github.com/david44hello/paper_goluskin-bottom-heat-loss-c
 
 ## Contents
 
-- `paper/goluskin_bottom_heat_loss_conjecture_v3.pdf` — Preprint PDF (`v3`, 20 pages; MD5 `2e39fe0ee0ade60bf0ed038ca784d14a`)
-- `paper/goluskin_bottom_heat_loss_conjecture_v3.tex` — Standalone LaTeX source (`v3`; MD5 `488427c636f01aa5aaf3a11b929eb9ad`)
-- `paper/` also keeps the files of version 1 (`v1.05`). Version 2 is at https://doi.org/10.5281/zenodo.25349615
+- `paper/goluskin_bottom_heat_loss_conjecture_v4.pdf` — Preprint PDF (`v4`, 20 pages; MD5 `fa01ad72aa192835494bd7b3003c89dd`)
+- `paper/goluskin_bottom_heat_loss_conjecture_v4.tex` — Standalone LaTeX source (`v4`; MD5 `2bc7fbf83d4df0a81106f526cc4f8774`)
+- `paper/` also keeps the files of version 1 (`v1.05`) and version 3. Version 2 is at https://doi.org/10.5281/zenodo.25349615
 - `replay/heat-bounds-replay-v1.tar.gz` — Verification archive for the numerical constants (SHA-256 `fa1ee167114b57ca51f1def414f4e8fb2e0bfd402e8c697c6fc85d8f9b945e29`)
 - `heat-bounds/` — The same archive, unpacked
 - `SHA256SUMS` — SHA-256 checksums (excluding `timestamps/`)
